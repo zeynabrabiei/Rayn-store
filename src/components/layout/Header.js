@@ -10,7 +10,7 @@ const navItems = [
     href: "/products#products",
   },
   {
-    label: "تماس با ما",
+    label: "تماس با lما",
     href: "/contact",
   },
 ];
@@ -90,7 +90,7 @@ function MenuIcon() {
 export default function Header({ cartCount = 0 }) {
   return (
     <header className="w-full border-b border-[#ece9e4] bg-white">
-      <div className="mx-auto flex h-[76px] max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-12">
+      <div className="mx-auto flex h-19 max-w-360 items-center justify-between px-5 sm:px-8 lg:px-12">
 
         {/* Logo */}
         <Link
@@ -150,7 +150,7 @@ export default function Header({ cartCount = 0 }) {
             <BagIcon />
 
             {cartCount > 0 && (
-              <span className="absolute -right-2 -top-2 flex h-[17px] min-w-[17px] items-center justify-center rounded-full bg-[#111111] px-1 text-[9px] font-medium text-white">
+              <span className="absolute -right-2 -top-2 flex h-4.25 min-w-4.25 items-center justify-center rounded-full bg-[#111111] px-1 text-[9px] font-medium text-white">
                 {cartCount > 99 ? "99+" : cartCount}
               </span>
             )}
